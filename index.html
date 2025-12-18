@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pretty Cure (Precure) - Trang web chính thức</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .hero {
+            background: white;
+            padding: 60px 40px;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 40px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            color: #764ba2;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: #764ba2;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn:hover {
+            background: #667eea;
+        }
+
+        .section {
+            background: white;
+            padding: 40px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .section h2 {
+            color: #764ba2;
+            font-size: 32px;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .card h3 {
+            color: #764ba2;
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+
+        .card p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        footer {
+            background: rgba(0,0,0,0.7);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 40px;
+        }
+
+        .series-list {
+            list-style: none;
+        }
+
+        .series-list li {
+            padding: 10px;
+            background: #f0f0f0;
+            margin-bottom: 8px;
+            border-radius: 5px;
+            border-left: 3px solid #667eea;
+        }
+
+        .series-list li:nth-child(odd) {
+            background: #e8e8ff;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            nav ul {
+                gap: 15px;
+                font-size: 14px;
+            }
+
+            .hero {
+                padding: 40px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">✨ Pretty Cure ✨</div>
+            <ul>
+                <li><a href="#home">Trang chủ</a></li>
+                <li><a href="#series">Series</a></li>
+                <li><a href="#characters">Nhân vật</a></li>
+                <li><a href="#news">Tin tức</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section class="hero" id="home">
+            <h1>🌸 Chào mừng đến thế giới Pretty Cure! 🌸</h1>
+            <p>Khám phá thế giới của các cô gái chiến binh xinh đẹp và dũng cảm, những người sở hữu sức mạnh biến đổi kỳ diệu!</p>
+            <button class="btn">Bắt đầu khám phá</button>
+        </section>
+
+        <section class="section" id="series">
+            <h2>📺 Các Series Pretty Cure</h2>
+            <p>Franchise Pretty Cure bao gồm nhiều series anime khác nhau, mỗi series có các nhân vật, cốt truyện và phép thuật riêng:</p>
+            <ul class="series-list">
+                <li><strong>Precure</strong> (2004-2005) - Series đầu tiên</li>
+                <li><strong>Futari wa Pretty Cure</strong> - Hai cô gái xinh đẹp</li>
+                <li><strong>Max Heart</strong> - Tiếp tục Futari wa Pretty Cure</li>
+                <li><strong>Splash Star</strong> (2006-2007) - Cô gái thủy thủ</li>
+                <li><strong>Yes! Pretty Cure 5</strong> (2007-2008) - 5 chiến binh</li>
+                <li><strong>Yes! Pretty Cure 5 Go Go!</strong> (2008-2009) - Tiếp tục phần trước</li>
+                <li><strong>Fresh Pretty Cure!</strong> (2009-2010) - Trái cây làm nguồn sức mạnh</li>
+                <li><strong>Heartcatch Pretty Cure!</strong> (2010-2011) - Tình yêu và xác định bản thân</li>
+                <li><strong>Suite Pretty Cure</strong> (2011-2012) - Âm nhạc và hài hòa</li>
+                <li><strong>Smile Pretty Cure!</strong> (2012-2013) - Nụ cười và hạnh phúc</li>
+                <li><strong>Doki Doki! Pretty Cure</strong> (2013-2014) - Yêu thương và tình bạn</li>
+                <li><strong>Happiness Charge Pretty Cure!</strong> (2014-2015) - Hạnh phúc và tình yêu</li>
+                <li><strong>Go! Princess Pretty Cure</strong> (2015-2016) - Giấc mơ của công chúa</li>
+                <li><strong>Mahou Tsukai Pretty Cure!</strong> (2016-2017) - Phép thuật và ma thuật</li>
+                <li><strong>KiraKira Pretty Cure A La Mode</strong> (2017-2018) - Bánh kẹo và tinh thể</li>
+                <li><strong>Hugtto! Pretty Cure</strong> (2018-2019) - Ôm và chăm sóc</li>
+                <li><strong>Star☆Twinkle Pretty Cure</strong> (2019-2020) - Tinh tú và vũ trụ</li>
+                <li><strong>Healin' Good Pretty Cure</strong> (2020-2021) - Chữa lành và tốt lành</li>
+                <li><strong>Tropical-Rouge! Pretty Cure</strong> (2021-2022) - Hàng rào san hô và biển</li>
+                <li><strong>Delicious Party♡Pretty Cure</strong> (2022-2023) - Đảng tiệc ngon miệng</li>
+            </ul>
+        </section>
+
+        <section class="section" id="characters">
+            <h2>🌟 Nhân vật nổi bật</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Nagisa Misumi</h3>
+                    <p><strong>Vai trò:</strong> Pretty Cure (Cure Black)<br>
+                    <strong>Đặc điểm:</strong> Tươi sáng, dũng cảm, thích thể thao<br>
+                    <strong>Phương pháp biến đổi:</strong> Thông qua liên kết tình bạn</p>
+                </div>
+
+                <div class="card">
+                    <h3>Honoka Yukishiro</h3>
+                    <p><strong>Vai trò:</strong> Pretty Cure (Cure White)<br>
+                    <strong>Đặc điểm:</strong> Thông minh, thần bí, yêu thích khoa học<br>
+                    <strong>Phương pháp biến đổi:</strong> Thông qua liên kết tình bạn</p>
+                </div>
+
+                <div class="card">
+                    <h3>Tsubomi Hanasaki</h3>
+                    <p><strong>Vai trò:</strong> Heartcatch Pretty Cure (Cure Blossom)<br>
+                    <strong>Đặc điểm:</strong> Yên tĩnh, thân thiện, yêu hoa<br>
+                    <strong>Phương pháp biến đổi:</strong> Thông qua Heartcatch Mirror</p>
+                </div>
+
+                <div class="card">
+                    <h3>Miyuki Hoshizora</h3>
+                    <p><strong>Vai trò:</strong> Smile Pretty Cure (Cure Happy)<br>
+                    <strong>Đặc điểm:</strong> Vui vẻ, tích cực, yêu các vị thần<br>
+                    <strong>Phương pháp biến đổi:</strong> Thông qua Smile Compact</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="news">
+            <h2>📰 Tin tức mới nhất</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Pretty Cure Mới Nhất</h3>
+                    <p>Loạt phim Pretty Cure mới nhất tiếp tục khám phá các theme mới và nhân vật đa dạng. Hãy cập nhật tin tức mới nhất về anime!<br><br><a href="#" class="btn">Tìm hiểu thêm</a></p>
+                </div>
+
+                <div class="card">
+                    <h3>Phim Điện ảnh</h3>
+                    <p>Có rất nhiều bộ phim điện ảnh Pretty Cure được sản xuất qua các năm, mỗi bộ có câu chuyện độc đáo.<br><br><a href="#" class="btn">Khám phá phim</a></p>
+                </div>
+
+                <div class="card">
+                    <h3>Merchandise</h3>
+                    <p>Từ đồ chơi đến quần áo, Pretty Cure merchandise có sẵn rộng rãi cho các fan trên khắp thế giới.<br><br><a href="#" class="btn">Xem hàng</a></p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Pretty Cure Fan Website | Made with ❤️ for Precure Fans</p>
+        <p>Trang web này được tạo tự động nhằm mục đích giới thiệu về Pretty Cure</p>
+    </footer>
+</body>
+</html>
